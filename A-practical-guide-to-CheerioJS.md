@@ -120,7 +120,7 @@ $('p[lang^="lang"]').text(); // Selects the first 'p' block with a 'lang' attrib
 
 ### Tutorial - Basic Parsing
 
-**Loading Data**
+#### Loading Data
 
 After you've made a request and have HTML available as a string, you must first tell CheerioJS to load your data.
 
@@ -131,7 +131,7 @@ let $ = this.cheerio.load(data); // This loads the Cheerio library. You may now 
 
 It is recommended that you use the `$` symbol as a variable, but this is merely convention and not a requirement.
 
-**Example**
+#### Example
 
 With a given HTML document, lets do some parsing.
 

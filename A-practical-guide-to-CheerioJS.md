@@ -4,7 +4,7 @@ We're sure that you've noticed at this point that when we're handling HTTP parsi
 
 If you are not familiar, CheerioJS is a library which allows you to programmatically pull information from HTML. This is the core fundamental on how Paperback works. Each source that you create is simply a set of parsing logic.
 
-#### Quick Reference Guide
+##### Quick Reference Guide
 
 #### The Basics
 

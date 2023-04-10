@@ -6,7 +6,7 @@ If you are not familiar, CheerioJS is a library which allows you to programmatic
 
 ##### Quick Reference Guide
 
-#### The Basics
+**The Basics**
 
 ```ts
 $("div").text(); // Get the text of the first 'div' block that the system can find
@@ -15,7 +15,7 @@ $("#apple").text(); // Get the text of ANY first object which has id="apple" inc
 $("div.apple").text(); // Gets the text of the first 'div' block which ALSO has class="apple"
 ```
 
-#### An example
+**An example**
 
 ```ts
 <p id="someText" lang="en">
@@ -26,7 +26,7 @@ $('p#someText').text()		// This will return 'This is some text'
 $('p#someText').attr('lang')	// This will return 'en'
 ```
 
-#### "I need something deeper" example
+**"I need something deeper" example**
 
 ```html
 <p class="someClass">

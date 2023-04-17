@@ -1,4 +1,4 @@
-using paperback cli, how to install?
+using paperback cli, [how to install?](https://github.com/hoang3402/extensions-vn/wiki/Install-paperback)
 
 ```bash
 paperback test [source you want to test] (--ip=[ip you phone])
